@@ -7,8 +7,8 @@
 
 import random
 # Linear search can handle a shuffled list
-list = random.sample(range(1, 101), 100)
-search_value = int(input('input a number between 1 and 100: '))
+list = random.sample(range(1, 201), 200)
+search_value = int(input('input a number between 1 and 200: '))
 
 for i in range(0,len(list)):
 	if list[i] == search_value:
